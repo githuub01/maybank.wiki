@@ -1,0 +1,1 @@
+[camparison explanation](https://docs.google.com/spreadsheets/d/1I42qSdxAyraaUTLXUVLWP6AdjrLNV-iE/edit?usp=drive_link&ouid=102977265057633050284&rtpof=true&sd=true)
